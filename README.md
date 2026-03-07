@@ -1,9 +1,10 @@
 # Olá! Eu sou o Eduardo Pereira
 
 ### Sobre mim
-- 🎓 Cursando Análise e Desenvolvimento de Sistemas e Bacharelado em Matemática na UFMS.
-- 🔍 Tenho interesse em aprender novas tecnologias e aplicá-las em projetos práticos que unam teoria e prática.
-- 🛠️ Curioso em descobrir como diferentes áreas se ligam, da lógica matemática até a prática em programação.
+- 🎓 Cursando **Bacharelado em Matemática (UFMS)** e **Análise e Desenvolvimento de Sistemas (SENAC-MS)**.
+- 💻 Técnico em **Desenvolvimento de Sistemas** pelo SENAC-MS.
+- 🔍 Interesse em aprender novas tecnologias e aplicá-las em projetos que conectem **teoria e prática**.
+- 🧠 Curioso em explorar como **lógica matemática, dados e programação** se relacionam na construção de soluções computacionais.
 
 ### Minhas redes
 <p align="left">
