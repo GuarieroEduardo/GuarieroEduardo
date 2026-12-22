@@ -26,6 +26,9 @@ Desenvolvedor full stack e estudante de **Matemática (UFMS)** e de **Análise e
   <a href="https://github.com/GuarieroEduardo" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
+  <a href="https://lattes.cnpq.br/1321859757650337" target="_blank">
+    <img src="https://img.shields.io/badge/Curr%C3%ADculo%20Lattes-1F4E79?style=for-the-badge" alt="Currículo Lattes">
+  </a>
 </p>
 
 ---
