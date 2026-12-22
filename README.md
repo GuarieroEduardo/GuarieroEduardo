@@ -31,8 +31,8 @@ Desenvolvedor full stack e estudante de **Matemática (UFMS)** e de **Análise e
 ---
 <div >
   <a href="https://github.com/GuarieroEduardo">
-    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=GuarieroEduardo&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=GuarieroEduardo&layout=compact&langs_count=7&theme=dark"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=GuarieroEduardo&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=GuarieroEduardo&layout=compact&langs_count=7&theme=dark"/>
   </a>
 </div>
 <br>
